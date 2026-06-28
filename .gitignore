@@ -1,0 +1,17 @@
+# Secrets / env
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# browser-use / playwright artifacts
+*.log
+.browser_use/
+playwright-report/
+
+# OS
+.DS_Store
+Thumbs.db

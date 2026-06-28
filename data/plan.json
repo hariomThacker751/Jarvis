@@ -1,0 +1,92 @@
+{
+  "days": [
+    {
+      "date": "2026-06-24",
+      "tasks": [
+        {
+          "id": "18a80e19",
+          "task": "talk to hash about ai like restraunts lead scraper"
+        },
+        {
+          "id": "232a4312",
+          "task": "Test task"
+        },
+        {
+          "id": "fe1637b5",
+          "task": "punit bhaiyas sales agent 1 july"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-25",
+      "tasks": [
+        {
+          "id": "99a7cc34",
+          "task": "punit bhaiyas sales agent 1 july"
+        },
+        {
+          "id": "752d0c59",
+          "task": "punit bhaiyas sales agent 1 july"
+        },
+        {
+          "id": "3d19aa7b",
+          "task": "punit bhaiyas sales agent 1 july"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-26",
+      "tasks": [
+        {
+          "id": "1c6150fb",
+          "task": "isro hackthoan idea submission"
+        },
+        {
+          "id": "e0212126",
+          "task": "isro hackthoan idea submission on 1 july"
+        },
+        {
+          "id": "534517b6",
+          "task": "kiro subscription autopay"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-28",
+      "tasks": [
+        {
+          "id": "1ca81d89",
+          "task": "remind about kiro subscription autopay after 4 days"
+        },
+        {
+          "id": "8b1803fe",
+          "task": "kiro subscription autopay"
+        },
+        {
+          "id": "697acda3",
+          "task": "remind about kiro subscription autopay"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "tasks": [
+        {
+          "id": "66bffe20",
+          "task": "flowzint hackthoan is in 3 july"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "tasks": [
+        {
+          "id": "27832635",
+          "task": "odoo hackathon on 11th July"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2026-06-24T08:38:11.496331+00:00",
+  "task_hash": "22|99a7cc34|fe1637b5|534517b6|9c05a3e3|1c6150fb|2eff9524|66bffe20|e0212126|19d78ea1|6c53dfca|18a80e19|8b1803fe|752d0c59|697acda3|232a4312|27832635|1ca81d89|3d19aa7b"
+}

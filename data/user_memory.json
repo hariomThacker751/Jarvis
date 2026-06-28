@@ -1,0 +1,105 @@
+{
+  "profile": {
+    "name": "Hariom Thacker",
+    "nickname": "Hariom",
+    "occupation": "AI Automation Engineer and Strategic Ghostwriter",
+    "headline": "AI Automation & Strategic Ghostwriting for Founders | Engineering Student @ SVNIT",
+    "company": "Autonerve",
+    "education": "B.Tech ECE, Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
+    "location": "Surat, Gujarat, India",
+    "languages_spoken": ["English", "Hindi"],
+    "timezone": "UTC +05:30",
+    "interests": ["Deep Learning", "Computer Vision", "AI Automation", "Startups", "Entrepreneurship"],
+    "github": {
+      "url": "https://github.com/hariomThacker751",
+      "bio": "Focusing. Currently learning: AI integrations + microservices",
+      "followers": 3,
+      "following": 2,
+      "total_repos": 15
+    },
+    "linkedin": {
+      "url": "https://www.linkedin.com/in/hariom-thacker-020bb8312/",
+      "connections": "500+",
+      "followers": "~1,893"
+    },
+    "notion_linkedin_strategy": "https://app.notion.com/p/Linkedin-Post-2-0-2cf2ebcbf9e680f09aa5c58505e3b22e"
+  },
+  "contacts": {},
+  "preferences": {
+    "communication_style": "technical, professional, no emojis",
+    "tone": "authoritative with entrepreneurial energy",
+    "audience": "founders, researchers, engineers, technical recruiters"
+  },
+  "skills_and_work": {
+    "domain_expertise": [
+      "Deep Learning",
+      "Computer Vision",
+      "GANs",
+      "Hybrid Attention Fusion Transformers (HAFT)",
+      "Deepfake Detection (frequency domain / FFT analysis)",
+      "Computational Photography / Bokeh Rendering",
+      "AI Automation",
+      "Growth Engineering",
+      "Strategic Ghostwriting",
+      "Browser Automation & Anti-Detection",
+      "Full-Stack Web Development (React, TypeScript, Vite)"
+    ],
+    "current_projects": ["Autonerve - HITL Personal AI Agent"],
+    "achievements": [
+      "Top 3 - Genesis Deep Learning Competition with Pixify (99.5% accuracy)",
+      "NTIRE 2026 Rank 1 LPIPS, Rank 2 overall in Controllable Bokeh Rendering Challenge",
+      "Built Autonerve - a fully autonomous HITL AI agent with anti-ban browser automation",
+      "Co-authored NTIRE 2026 challenge paper for controllable bokeh rendering"
+    ],
+    "repos": [
+      {
+        "name": "Pixify",
+        "tech": ["Python", "PyTorch", "Streamlit", "OpenCV", "NumPy"],
+        "desc": "Deepfake detection with dual-stream spatial + frequency domain (FFT) analysis"
+      },
+      {
+        "name": "HAFT",
+        "tech": ["Python", "PyTorch"],
+        "desc": "Controllable Aperture Bokeh rendering - fork of Bokehlicious (ICCV 2025)"
+      },
+      {
+        "name": "career-navigator",
+        "tech": ["TypeScript", "React", "Vite", "shadcn-ui", "Tailwind CSS", "Supabase"],
+        "desc": "Career platform built with Lovable"
+      },
+      {
+        "name": "Nvidia-nemostron-fine-tuning",
+        "tech": ["Python"],
+        "desc": "NVIDIA model fine-tuning"
+      },
+      {
+        "name": "NTIRE-CABR",
+        "tech": ["Python"],
+        "desc": "NTIRE 2026 Controllable Aperture Bokeh Challenge"
+      },
+      {
+        "name": "HackWell",
+        "tech": ["TypeScript"],
+        "desc": "Hackathon project"
+      },
+      {
+        "name": "Hough-Transform",
+        "tech": ["Python"],
+        "desc": "Computer vision Hough transform implementation"
+      },
+      {
+        "name": "AutoGm",
+        "tech": ["TypeScript"],
+        "desc": "Automation project"
+      }
+    ]
+  },
+  "daily_life": {
+    "goals": [
+      "Build Autonerve into a full AI assistant",
+      "Grow LinkedIn presence as a thought leader in AI automation",
+      "Ship AI automation products for founders",
+      "Deepen expertise in AI integrations + microservices"
+    ]
+  }
+}

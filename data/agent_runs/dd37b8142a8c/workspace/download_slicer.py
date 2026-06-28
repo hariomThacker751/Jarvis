@@ -1,0 +1,1 @@
+import webbrowser; webbrowser.open('https://download.slicer.org/')

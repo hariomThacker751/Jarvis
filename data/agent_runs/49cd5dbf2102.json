@@ -1,0 +1,35 @@
+{
+  "id": "49cd5dbf2102",
+  "goal": "hello",
+  "status": "done",
+  "steps": [
+    {
+      "n": 1,
+      "thought": "The goal is not clearly defined, I need to ask the human for clarification",
+      "tool": "ask_human",
+      "args": {
+        "question": "What would you like to achieve?",
+        "context": "The current goal is 'hello'"
+      },
+      "observation": "No human channel is wired up for this run.",
+      "ok": false,
+      "ts": "2026-06-27T16:50:05.807487+00:00"
+    },
+    {
+      "n": 2,
+      "thought": "Since there's no human channel available, I'll try to provide a generic greeting",
+      "tool": "finish",
+      "args": {
+        "answer": "Hello, I'm Jarvis, your AI Chief of Staff. How can I assist you today?"
+      },
+      "observation": "Hello, I'm Jarvis, your AI Chief of Staff. How can I assist you today?",
+      "ok": true,
+      "ts": "2026-06-27T16:50:06.295480+00:00"
+    }
+  ],
+  "final_answer": "Hello, I'm Jarvis, your AI Chief of Staff. How can I assist you today?",
+  "error": "",
+  "created": "2026-06-27T16:50:03.833380+00:00",
+  "updated": "2026-06-27T16:50:06.296437+00:00",
+  "max_steps": 40
+}

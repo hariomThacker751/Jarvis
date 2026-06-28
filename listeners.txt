@@ -1,0 +1,40 @@
+84: window.addEventListener("mousemove", (e) => {
+140: window.addEventListener("resize", () => { resize(); });
+194: $$(".nav-item").forEach((b) => b.addEventListener("click", () => showView(b.dataset.view)));
+195: window.addEventListener("resize", () => moveIndicator($(".nav-item.active")));
+203: el.addEventListener("mousemove", (e) => {
+209: el.addEventListener("mouseleave", () => (el.style.transform = ""));
+402: document.addEventListener("visibilitychange", () => {
+450: ["#quick-job-form", "#job-form"].forEach((s) => $(s).addEventListener("submit", (e) => { e.preventDefault(); submitJob(e.target); }));
+451: ["#quick-social-form", "#social-form"].forEach((s) => $(s).addEventListener("submit", (e) => { e.preventDefault(); submitSocial(e.target); }));
+453: document.addEventListener("click", async (e) => {
+477: $("#refresh-btn").addEventListener("click", () => loadState().then(() => toast("Refreshed.")));
+478: $("#clear-logs").addEventListener("click", () => ($("#console").innerHTML = ""));
+483: $("#parse-form").addEventListener("submit", async (e) => {
+545: $("#tone-form").addEventListener("submit", async (e) => {
+559: $("#clear-tone").addEventListener("click", async () => {
+571: $("#ghostwriter-form").addEventListener("submit", async (e) => {
+589: $("#image-form").addEventListener("submit", async (e) => {
+790: $("#cal-prev").addEventListener("click", () => { calMonth--; if (calMonth < 0) { calMonth = 11; calYear--; } renderCalendar(); });
+791: $("#cal-next").addEventListener("click", () => { calMonth++; if (calMonth > 11) { calMonth = 0; calYear++; } renderCalendar(); });
+807: document.addEventListener("dragstart", (e) => {
+817: document.addEventListener("dragend", (e) => {
+825: list.addEventListener("dragover", (e) => { e.preventDefault(); e.dataTransfer.dropEffect = "move"; list.classList.add("drag-over"); });
+826: list.addEventListener("dragleave", (e) => { if (!list.contains(e.relatedTarget)) list.classList.remove("drag-over"); });
+827: list.addEventListener("drop", async (e) => {
+844: $("#task-cmd-form").addEventListener("submit", async (e) => {
+879: $("#replan-btn").addEventListener("click", async () => {
+912: $("#idea-form").addEventListener("submit", async (e) => {
+925: document.addEventListener("click", async (e) => {
+1067: input.addEventListener("input", () => {
+1088: input.addEventListener("keydown", (e) => {
+1096: $("#browser-form").addEventListener("submit", async (e) => {
+1145: document.addEventListener("click", (e) => {
+1153: $("#browser-clear-recents").addEventListener("click", async () => {
+1280: document.addEventListener("DOMContentLoaded", () => {
+1284: form.addEventListener("submit", async (e) => {
+1419: overlay.querySelector("#onboarding-dismiss").addEventListener("click", () => {
+1507: document.addEventListener("keydown", (e) => {
+1678: sendBtn.addEventListener("click", submitAnswer);
+1679: input.addEventListener("keydown", (e) => { if (e.key === "Enter") submitAnswer(); });
+1680: skipBtn.addEventListener("click", () => overlay.remove());

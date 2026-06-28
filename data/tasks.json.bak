@@ -1,0 +1,190 @@
+[
+  {
+    "id": "0527bc2d",
+    "task": "Submit camera-ready paper",
+    "due_date": "2026-07-05",
+    "priority": "high",
+    "status": "done",
+    "created_at": "2026-06-23T11:23:43.073856+00:00",
+    "completed_at": "2026-06-23T14:11:32.183612+00:00"
+  },
+  {
+    "id": "96f2e3ca",
+    "task": "Deploy WhatsApp bot",
+    "due_date": null,
+    "priority": "medium",
+    "status": "done",
+    "created_at": "2026-06-23T11:23:43.117546+00:00",
+    "completed_at": "2026-06-23T14:11:33.525571+00:00"
+  },
+  {
+    "id": "99a7cc34",
+    "task": "punit bhaiyas sales agent 1 july",
+    "due_date": "2026-07-01",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T11:53:48.381341+00:00"
+  },
+  {
+    "id": "79ea2488",
+    "task": "flowzint hackthoan is in 3 july",
+    "due_date": "2026-07-03",
+    "priority": "medium",
+    "status": "done",
+    "created_at": "2026-06-23T11:53:48.382346+00:00",
+    "completed_at": "2026-06-24T08:10:37.291296+00:00"
+  },
+  {
+    "id": "c10a931d",
+    "task": "Talk to Hash about AI restaurant lead scraper",
+    "due_date": "2026-06-24",
+    "priority": "medium",
+    "status": "done",
+    "created_at": "2026-06-23T11:53:48.382346+00:00",
+    "completed_at": "2026-06-23T15:12:15.497106+00:00"
+  },
+  {
+    "id": "fe1637b5",
+    "task": "punit bhaiyas sales agent 1 july",
+    "due_date": "2026-07-01",
+    "priority": "medium",
+    "status": "in_progress",
+    "created_at": "2026-06-23T11:53:48.382346+00:00"
+  },
+  {
+    "id": "534517b6",
+    "task": "kiro subscription autopay",
+    "due_date": "2026-07-15",
+    "priority": "medium",
+    "status": "in_progress",
+    "created_at": "2026-06-23T11:53:48.382346+00:00"
+  },
+  {
+    "id": "9c05a3e3",
+    "task": "13 september pokemon challange deadline for submission",
+    "due_date": "2026-09-13",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:06:56.896806+00:00"
+  },
+  {
+    "id": "1c6150fb",
+    "task": "isro hackthoan idea submission",
+    "due_date": "2026-07-01",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:06:56.896806+00:00"
+  },
+  {
+    "id": "2eff9524",
+    "task": "start ml",
+    "due_date": null,
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:06:56.896806+00:00"
+  },
+  {
+    "id": "66bffe20",
+    "task": "flowzint hackthoan is in 3 july",
+    "due_date": "2026-07-03",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:31:10.036247+00:00"
+  },
+  {
+    "id": "e0212126",
+    "task": "isro hackthoan idea submission on 1 july",
+    "due_date": "2026-07-01",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:44:39.205719+00:00"
+  },
+  {
+    "id": "19d78ea1",
+    "task": "start ml when i get some time",
+    "due_date": null,
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:44:39.205719+00:00"
+  },
+  {
+    "id": "6c53dfca",
+    "task": "kiro subscription autopay reminder",
+    "due_date": "2026-07-15",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-23T14:44:45.185895+00:00"
+  },
+  {
+    "id": "18a80e19",
+    "task": "talk to hash about ai like restraunts lead scraper",
+    "due_date": "2026-06-25",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T04:41:41.056212+00:00"
+  },
+  {
+    "id": "8b1803fe",
+    "task": "kiro subscription autopay",
+    "due_date": "2026-07-15",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T04:58:29.762781+00:00"
+  },
+  {
+    "id": "752d0c59",
+    "task": "punit bhaiyas sales agent 1 july",
+    "due_date": "2026-07-01",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T04:58:29.762781+00:00"
+  },
+  {
+    "id": "697acda3",
+    "task": "remind about kiro subscription autopay",
+    "due_date": "2026-07-15",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T05:12:50.158061+00:00"
+  },
+  {
+    "id": "232a4312",
+    "task": "Test task",
+    "due_date": "2026-06-25",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T06:26:31.861835+00:00"
+  },
+  {
+    "id": "27832635",
+    "task": "odoo hackathon on 11th July",
+    "due_date": "2026-07-11",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T07:34:15.410570+00:00"
+  },
+  {
+    "id": "1ca81d89",
+    "task": "remind about kiro subscription autopay after 4 days",
+    "due_date": "2026-06-28",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T07:34:15.410570+00:00"
+  },
+  {
+    "id": "3d19aa7b",
+    "task": "punit bhaiyas sales agent 1 july",
+    "due_date": "2026-07-01",
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T07:58:29.739637+00:00"
+  },
+  {
+    "id": "953ebbd2",
+    "task": "a",
+    "due_date": null,
+    "priority": "medium",
+    "status": "todo",
+    "created_at": "2026-06-24T08:44:11.890394+00:00"
+  }
+]

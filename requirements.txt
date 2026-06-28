@@ -1,0 +1,40 @@
+# ===========================================================================
+# Core dependencies (Python 3.10+)
+# ---------------------------------------------------------------------------
+# These power the web dashboard, the REST/SSE API, the LLM drafting pipeline,
+# and the Human-in-the-Loop answering/approval flow. They install on Python
+# 3.10 and newer.
+#
+# The autonomous BROWSER automation (job applier + LinkedIn publisher) needs
+# `browser-use`, which requires Python 3.11+. Those packages live in
+# requirements-agent.txt and are installed separately by start.bat when a
+# compatible Python is detected.
+# ===========================================================================
+
+# API / web server
+fastapi==0.111.1
+uvicorn[standard]==0.30.3
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# LLM integration
+langchain-groq>=0.1.9
+langchain-openai>=0.1.25
+langchain-anthropic>=0.1.23
+langchain-google-genai>=1.1.0
+openai>=1.43.0
+anthropic>=0.34.2
+groq>=0.9.0
+
+# Async HTTP + utilities
+httpx==0.27.0
+aiofiles==24.1.0
+PyYAML==6.0.2
+python-dotenv==1.0.1
+tenacity==8.5.0
+psutil>=5.9.0
+
+# Media engine: resolve a free-text query to the exact track so the agent can
+# PLAY the real song (local player or autoplay watch URL) instead of opening a
+# search page. Pure-Python, no system codecs required for resolution.
+yt-dlp>=2024.8.6

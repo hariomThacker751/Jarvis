@@ -1,0 +1,217 @@
+[
+  {
+    "name": "HITL - Ask Human For Help",
+    "active": false,
+    "nodes": [
+      {
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "ask-human",
+          "responseMode": "onReceived",
+          "options": {}
+        },
+        "id": "ah-webhook",
+        "name": "Webhook - Ask Human",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [240, 300],
+        "webhookId": "ask-human"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendAndWait",
+          "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+          "message": "=AGENT NEEDS HELP\n\nCategory: {{ $json.body.category }}\nContext: {{ $json.body.context }}\n\nQuestion:\n{{ $json.body.question }}\n\nReply with the answer the agent should use.",
+          "responseType": "freeText",
+          "options": {}
+        },
+        "id": "ah-telegram-wait",
+        "name": "Telegram - Ask & Wait (free text)",
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [520, 300],
+        "credentials": {
+          "telegramApi": {
+            "id": "TELEGRAM_CRED_ID",
+            "name": "Telegram Bot"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "={{ $('Webhook - Ask Human').item.json.body.callback_url }}",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "X-HITL-Secret",
+                "value": "={{ $('Webhook - Ask Human').item.json.body.shared_secret }}"
+              },
+              {
+                "name": "Content-Type",
+                "value": "application/json"
+              }
+            ]
+          },
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={\n  \"request_id\": \"{{ $('Webhook - Ask Human').item.json.body.request_id }}\",\n  \"answer\": {{ JSON.stringify($json.data.text) }}\n}",
+          "options": {}
+        },
+        "id": "ah-callback",
+        "name": "HTTP - Return Answer To Agent",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [800, 300]
+      }
+    ],
+    "connections": {
+      "Webhook - Ask Human": {
+        "main": [[{ "node": "Telegram - Ask & Wait (free text)", "type": "main", "index": 0 }]]
+      },
+      "Telegram - Ask & Wait (free text)": {
+        "main": [[{ "node": "HTTP - Return Answer To Agent", "type": "main", "index": 0 }]]
+      }
+    },
+    "settings": { "executionOrder": "v1" },
+    "tags": ["hitl", "personal-agent"]
+  },
+  {
+    "name": "Social Media Approval Pipeline",
+    "active": false,
+    "nodes": [
+      {
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "social-approval",
+          "responseMode": "onReceived",
+          "options": {}
+        },
+        "id": "sa-webhook",
+        "name": "Webhook - Social Draft",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [240, 300],
+        "webhookId": "social-approval"
+      },
+      {
+        "parameters": {
+          "resource": "message",
+          "operation": "sendAndWait",
+          "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+          "message": "=DRAFT FOR APPROVAL\n\nTopic: {{ $json.body.topic }}\nChannel: {{ $json.body.channel }}\n\n---\n{{ $json.body.draft_text }}\n---\n\nApprove to publish to LinkedIn, or Reject.",
+          "responseType": "approval",
+          "approvalOptions": {
+            "values": {
+              "approvalType": "double",
+              "approveLabel": "Approve",
+              "disapproveLabel": "Reject / Edit"
+            }
+          },
+          "options": {}
+        },
+        "id": "sa-telegram-approval",
+        "name": "Telegram - Approve or Reject",
+        "type": "n8n-nodes-base.telegram",
+        "typeVersion": 1.2,
+        "position": [520, 300],
+        "credentials": {
+          "telegramApi": {
+            "id": "TELEGRAM_CRED_ID",
+            "name": "Telegram Bot"
+          }
+        }
+      },
+      {
+        "parameters": {
+          "conditions": {
+            "options": { "caseSensitive": true, "typeValidation": "strict" },
+            "conditions": [
+              {
+                "id": "approved-check",
+                "leftValue": "={{ $json.data.approved }}",
+                "rightValue": true,
+                "operator": { "type": "boolean", "operation": "true", "singleValue": true }
+              }
+            ],
+            "combinator": "and"
+          },
+          "options": {}
+        },
+        "id": "sa-if",
+        "name": "IF Approved",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2,
+        "position": [800, 300]
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "={{ $('Webhook - Social Draft').item.json.body.callback_url }}",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "X-HITL-Secret",
+                "value": "={{ $('Webhook - Social Draft').item.json.body.shared_secret }}"
+              },
+              { "name": "Content-Type", "value": "application/json" }
+            ]
+          },
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={\n  \"draft_id\": \"{{ $('Webhook - Social Draft').item.json.body.draft_id }}\",\n  \"approved\": true,\n  \"post_text\": {{ JSON.stringify($('Webhook - Social Draft').item.json.body.draft_text) }},\n  \"edited\": false\n}",
+          "options": {}
+        },
+        "id": "sa-publish",
+        "name": "HTTP - Trigger Publish",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [1080, 200]
+      },
+      {
+        "parameters": {
+          "method": "POST",
+          "url": "={{ $('Webhook - Social Draft').item.json.body.callback_url }}",
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "X-HITL-Secret",
+                "value": "={{ $('Webhook - Social Draft').item.json.body.shared_secret }}"
+              },
+              { "name": "Content-Type", "value": "application/json" }
+            ]
+          },
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={\n  \"draft_id\": \"{{ $('Webhook - Social Draft').item.json.body.draft_id }}\",\n  \"approved\": false,\n  \"post_text\": {{ JSON.stringify($('Webhook - Social Draft').item.json.body.draft_text) }},\n  \"edited\": false\n}",
+          "options": {}
+        },
+        "id": "sa-reject",
+        "name": "HTTP - Notify Rejected",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "position": [1080, 400]
+      }
+    ],
+    "connections": {
+      "Webhook - Social Draft": {
+        "main": [[{ "node": "Telegram - Approve or Reject", "type": "main", "index": 0 }]]
+      },
+      "Telegram - Approve or Reject": {
+        "main": [[{ "node": "IF Approved", "type": "main", "index": 0 }]]
+      },
+      "IF Approved": {
+        "main": [
+          [{ "node": "HTTP - Trigger Publish", "type": "main", "index": 0 }],
+          [{ "node": "HTTP - Notify Rejected", "type": "main", "index": 0 }]
+        ]
+      }
+    },
+    "settings": { "executionOrder": "v1" },
+    "tags": ["hitl", "social", "personal-agent"]
+  }
+]

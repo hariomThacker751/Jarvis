@@ -1,0 +1,322 @@
+INFO:     127.0.0.1:59894 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59895 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59897 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65470 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65468 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65465 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59657 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65462 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59666 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58076 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52023 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58082 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52025 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52027 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52029 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52035 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52038 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49900 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52666 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52667 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56532 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56533 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55898 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55899 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55900 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55901 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54074 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51004 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51005 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52131 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52132 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57375 - "PATCH /api/tasks/5a965e17/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59826 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55002 - "PATCH /api/tasks/6abd36ba/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53296 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54796 - "PATCH /api/tasks/72938376/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57300 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63171 - "PATCH /api/tasks/51fe8002/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52729 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64764 - "PATCH /api/tasks/0e564f35/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55675 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56934 - "PATCH /api/tasks/0e564f35/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61184 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60368 - "PATCH /api/tasks/ed898dec/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50612 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64724 - "PATCH /api/tasks/03c6b6e3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56182 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50846 - "PATCH /api/tasks/fbe5c79a/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62965 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59242 - "PATCH /api/tasks/f4f9c057/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58173 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64299 - "PATCH /api/tasks/2b295e34/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56819 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54927 - "PATCH /api/tasks/c0c13854/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54795 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53120 - "PATCH /api/tasks/86e53e7d/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58256 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59750 - "PATCH /api/tasks/fae429a7/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64299 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60831 - "PATCH /api/tasks/fae429a7/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63879 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63103 - "PATCH /api/tasks/fae429a7/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56674 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50260 - "PATCH /api/tasks/527723f0/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52488 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54854 - "PATCH /api/tasks/ebb34174/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58507 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57500 - "PATCH /api/tasks/527723f0/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51257 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52020 - "PATCH /api/tasks/ebb34174/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59300 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57160 - "PATCH /api/tasks/04ec4409/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59162 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61407 - "PATCH /api/tasks/ff801adc/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54392 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64899 - "PATCH /api/tasks/8640a679/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53770 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59896 - "PATCH /api/tasks/8af28c4a/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59732 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63596 - "PATCH /api/tasks/866b7a8b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53858 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53805 - "PATCH /api/tasks/27832635/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61620 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49279 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59954 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59955 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61336 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61337 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60239 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60240 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60241 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60242 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60243 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54551 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54552 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51855 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51856 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58382 - "PATCH /api/tasks/0113a004/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52570 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49723 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49724 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59143 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59144 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63707 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63708 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61462 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61463 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61464 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61465 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61466 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63217 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63218 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52678 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52679 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58553 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58554 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50339 - "PATCH /api/tasks/b4325bce/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56963 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63278 - "PATCH /api/tasks/f993822d/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54680 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54013 - "PATCH /api/tasks/f993822d/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62033 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62034 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51000 - "PATCH /api/tasks/c3575903/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52668 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55587 - "GET /api/memory/v2/context?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55588 - "GET /api/memory/v2/facts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55589 - "GET /api/memory/v2/entities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55590 - "GET /api/memory/v2/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62126 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62127 - "GET /api/memory/v2/context?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62128 - "GET /api/memory/v2/facts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55637 - "GET /api/memory/v2/entities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51802 - "GET /api/memory/v2/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51803 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62780 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62781 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62782 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62783 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62784 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54032 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54033 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54034 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54035 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54036 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65275 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65276 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53965 - "GET /api/memory/v2/context?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53966 - "GET /api/memory/v2/facts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53967 - "GET /api/memory/v2/entities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53968 - "GET /api/memory/v2/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50451 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63707 - "GET /api/memory/v2/context?q= HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53409 - "GET /api/memory/v2/facts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53410 - "GET /api/memory/v2/entities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60692 - "GET /api/memory/v2/graph HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60693 - "GET /api/projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65403 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65404 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52659 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52660 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52661 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52662 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54530 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54531 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62733 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62734 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63738 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63739 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58180 - "GET /api/browser/capabilities HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:58181 - "GET /api/browser/capabilities HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:61473 - "GET /api/automations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61474 - "GET /api/automations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62405 - "GET /api/integrations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62406 - "GET /api/integrations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62458 - "POST /api/integrations/google-calendar/connect HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:52301 - "POST /api/integrations/gmail/connect HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:51411 - "GET /api/system/audit?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51412 - "GET /api/system/audit?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54062 - "GET /api/integrations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54063 - "GET /api/integrations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58633 - "GET /api/system/audit?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58634 - "GET /api/system/audit?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64674 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64675 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65441 - "POST /api/tasks/add HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65442 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56718 - "POST /api/tasks/add HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58635 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63267 - "POST /api/tasks/add HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60729 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59740 - "POST /api/tasks/add HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63983 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58541 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58540 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58542 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58543 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54084 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54083 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54085 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54086 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64026 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64027 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64028 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64029 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54159 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54783 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54784 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54785 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54786 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54787 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58563 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61430 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61431 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54504 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54505 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58075 - "PATCH /api/tasks/9c05a3e3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49662 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56953 - "PATCH /api/tasks/9c05a3e3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63502 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65359 - "PATCH /api/tasks/9c05a3e3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61837 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62325 - "PATCH /api/tasks/9c05a3e3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60153 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59113 - "PATCH /api/tasks/9c05a3e3/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64615 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50284 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50285 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50286 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50287 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55122 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50485 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50486 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50487 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50488 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55853 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54458 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54459 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60868 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60869 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56755 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56756 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51051 - "GET /api/browser/capabilities HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:51052 - "GET /api/browser/capabilities HTTP/1.1" 500 Internal Server Error
+INFO:     127.0.0.1:51843 - "GET /api/automations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51844 - "GET /api/automations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50400 - "GET /api/integrations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50401 - "GET /api/integrations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63694 - "GET /api/system/audit?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63695 - "GET /api/system/audit?limit=100 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52461 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52462 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52463 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52464 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59038 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59037 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59039 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59040 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62401 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58642 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58643 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58644 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56152 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56153 - "GET /api/plan/unified HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54350 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54351 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64856 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64857 - "GET /api/home/briefing HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65052 - "GET /api/state HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65053 - "GET /api/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65054 - "GET /api/ideas HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65055 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65056 - "GET /api/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51252 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51253 - "GET /api/inbox HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50984 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50985 - "GET /api/delegations HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58805 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58806 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58808 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58807 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54239 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57329 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59501 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59502 - "GET /api/v3/memory/items HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51207 - "GET /api/v3/memory/entities HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52869 - "GET /api/v3/memory/graph HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52870 - "GET /api/v3/memory/suggestions?status=pending&limit=50 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52871 - "GET /api/v3/memory/conflicts?unresolved_only=true HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50064 - "POST /api/v3/memory/entities HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50066 - "POST /api/v3/memory/entities HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50068 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50070 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50072 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50075 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50078 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50080 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50082 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:50084 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62223 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62225 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62227 - "POST /api/v3/memory HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62348 - "POST /api/v3/memory/entities HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62350 - "POST /api/v3/memory/entities HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62352 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62354 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62358 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62360 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62362 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:62364 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:65273 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:65277 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:65279 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:65281 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:65283 - "POST /api/v3/memory/items HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:65285 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65287 - "GET /api/v3/memory/dashboard HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65289 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /api/state HTTP/1.1" 200 OK
